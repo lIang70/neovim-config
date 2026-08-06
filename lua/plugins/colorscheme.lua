@@ -1,11 +1,15 @@
 return {
   {
-    "Shatur/neovim-ayu",
-    name = "ayu",
+    "catppuccin/nvim",
+    name = "catppuccin",
     priority = 1000,
+    opts = {
+      transparent_background = true,
+      float = { transparent = true },
+    },
   },
   {
     "LazyVim/LazyVim",
-    opts = { colorscheme = "ayu-mirage" },
+    opts = { colorscheme = "catppuccin-mocha" },
   },
 }
